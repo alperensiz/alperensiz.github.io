@@ -226,7 +226,7 @@ Exploit kodu:
 
 
 
-```code
+```python
 #!/usr/bin/env python3
 from pwn import *
 import re
