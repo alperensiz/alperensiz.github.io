@@ -19,7 +19,7 @@ future: true
 
 title: alperensiz # the main title
 
-tagline: Game Security Research & Anti-Cheat Internals # it will display as the subtitle
+tagline: Game Security & Anti-Cheat Researcher # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Anti-cheat evasion research, reverse engineering notes, and game security internals.
